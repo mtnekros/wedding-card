@@ -213,11 +213,11 @@ h2{font-size:max(34px,min(calc(5.6*var(--vh)),52px));color:var(--head)}
   <p class="hail up" style="--d:.3s"><span lang="ne">शुभ विवाह</span><span lang="en">You’re invited</span></p>
   <p class="from up" style="--d:.4s"><span lang="ne">परिवारको आशीर्वादसहित हामी</span><span lang="en">Together with our families, we</span></p>
   <h1>
-   <span class="side bride-side"><span class="kin up" lang="ne">श्री अम्बर बहादुर विष्ट र<br>श्रीमती याङ कुमारी राईकी सुपुत्री</span>
-    <span class="n up"><span lang="ne">प्रतिभा विष्ट</span><span lang="en">Pratibha Bista</span></span></span>
+   <span class="side bride-side"><span class="kin up" lang="ne">श्री अम्बर बहादुर विष्ट र<br>श्रीमती याङ कुमारी विष्टकी सुपुत्री</span>
+    <span class="n up"><span lang="ne">प्रतिभा विष्ट</span><span lang="en">Pratibha Bista</span></span><span class="kin up" lang="en">daughter of Mr. Ambar Bahadur Bista<br>&amp; Mrs. Yang Kumari Bista</span></span>
    <span class="r up" style="--d:.6s"><span lang="ne">र</span><span lang="en">&amp;</span></span>
    <span class="side groom-side"><span class="kin up" lang="ne">श्री दीप कुमार तामाङ र<br>श्रीमती ईश्वरी कुमारी लामाका सुपुत्र</span>
-    <span class="n up"><span lang="ne">ई. दिवश तामाङ</span><span lang="en">Er. Diwash Tamang</span></span></span>
+    <span class="n up"><span lang="ne">ई. दिवश तामाङ</span><span lang="en">Er. Diwash Tamang</span></span><span class="kin up" lang="en">son of Mr. Dip Kumar Tamang<br>&amp; Mrs. Ishwori Kumari Lama</span></span>
   </h1>
   <div class="msg up" style="--d:.95s">
    <p class="both"><span lang="ne">नयाँ जीवनको सुरुवात गर्दैछौं। हाम्रो विवाह तथा प्रीतिभोजको खुशीमा यहाँको साथ र आशीर्वादको अपेक्षा गर्दछौं।</span><span lang="en">invite you to celebrate our wedding and reception with us. Your presence and blessings will make the day complete.</span></p>
@@ -235,11 +235,11 @@ h2{font-size:max(34px,min(calc(5.6*var(--vh)),52px));color:var(--head)}
  <p class="day up" style="--d:.6s"><span lang="ne">माघ १५</span><span lang="en">29 January</span></p>
  <p class="date up" style="--d:.7s"><span lang="ne">शुक्रबार, २०८३ साल (२९ जनवरी २०२७)</span><span lang="en">Friday, 2027 (Magh 15, 2083)</span></p>
  <dl class="facts up" style="--d:.85s">
-  <div><dt><span lang="ne">समय</span><span lang="en">Time</span></dt><dd><span lang="ne">छिट्टै जानकारी गराइनेछ</span><span lang="en">We will let you know soon</span></dd></div>
+  <div><dt><span lang="ne">समय</span><span lang="en">Time</span></dt><dd><span lang="ne">बिहान १० बजेदेखि</span><span lang="en">10 am onwards</span></dd></div>
   <div><dt><span lang="ne">स्थान</span><span lang="en">Venue</span></dt><dd><span lang="ne">दरबार रेस्ट्रो होटल एण्ड पार्टी भेन्यू</span><span lang="en">Durbar Restro Hotel &amp; Party Venue</span></dd></div>
  </dl>
  <a class="map up" style="--d:1s" href="https://www.google.com/maps/place/Durbar+Restro+Hotel+%26+Party+Venue/@27.6579375,85.3180625,17z/data=!4m2!3m1!1s0x39eb176325f4b319:0x9ad9c24fc463f586" target="_blank" rel="noopener"><span lang="ne">नक्सा हेर्नुहोस्</span><span lang="en">Open map</span></a>
- <ul class="count up" style="--d:1.15s" role="timer" data-at="2027-01-29T00:00:00+05:45" data-ne="विवाह हुन बाँकी समय" data-en="Time left until the wedding"></ul>
+ <ul class="count up" style="--d:1.15s" role="timer" data-at="2027-01-29T10:00:00+05:45" data-end="2027-01-30T00:00:00+05:45" data-ne="विवाह हुन बाँकी समय" data-en="Time left until the wedding"></ul>
 </section>
 
 <section class="page event night reception" data-page="reception">
@@ -308,7 +308,7 @@ add('.night', [[4, 0], [82, -5], [19, -13, 1], [68, -11, 1]].map(([x, up, wide],
   `<div class="deco light" style="left:${x}%;top:${y}%;width:${r}px;height:${r}px;--w:${1.6 + i % 5 * .5}s;--d:${(i * .12).toFixed(2)}s"></div>`).join('') + '<i class="deco spark"></i>'.repeat(16));
 
 // Countdowns run to data-at (Nepal time, +05:45), say "today" until data-end, then disappear.
-// The wedding time is not known yet, so it counts to midnight and has no data-end: "today" lasts the whole day.
+// The wedding has no end time on the card; its data-end is midnight, so "today" lasts the rest of that day.
 const UNITS = { ne: ['दिन', 'घण्टा', 'मिनेट', 'सेकेन्ड'], en: ['days', 'hours', 'minutes', 'seconds'] };
 const countdown = (at, end, now, lang) => {
   const sec = Math.ceil((at - now) / 1000);
